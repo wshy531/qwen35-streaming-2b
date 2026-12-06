@@ -1,0 +1,213 @@
+{
+  "training_windows": {
+    "full": 2100,
+    "partial": 600,
+    "unknown": 300
+  },
+  "training_source_media_sha_count": 1834,
+  "distinct_ordered_inputs": 2822,
+  "training_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "final_adapter_sha256": {
+    "A": "82bdbbd6c5b502238cdcb9da53f7e3f528d86ccac7f677cfceb521bedffb2b25",
+    "B": "3d48c50e5505060311bf50906bac635a11aa63c6cdc91ff5891e44cd3a025d74",
+    "C": "08b291baae4556197abb3f99fb588b8ea3837aa917722a60a589ea6fa59ae435"
+  },
+  "development": {
+    "all": {
+      "base": 164,
+      "A": 171,
+      "B": 168,
+      "C": 166
+    },
+    "StreamingBench": {
+      "base": 106,
+      "A": 109,
+      "B": 108,
+      "C": 107
+    },
+    "NExT-QA": {
+      "base": 44,
+      "A": 46,
+      "B": 45,
+      "C": 44
+    },
+    "S-EMBER/current": {
+      "base": 8,
+      "A": 10,
+      "B": 9,
+      "C": 9
+    },
+    "S-EMBER/old": {
+      "base": 6,
+      "A": 6,
+      "B": 6,
+      "C": 6
+    }
+  },
+  "actor": {
+    "base": {
+      "Y": {
+        "correct": 64,
+        "refusal": 10,
+        "miss": 8
+      },
+      "N": {
+        "identified": 4
+      },
+      "U": {
+        "identified": 23,
+        "refusal": 29,
+        "unspecific": 2
+      }
+    },
+    "A": {
+      "Y": {
+        "correct": 66,
+        "miss": 15,
+        "refusal": 1
+      },
+      "N": {
+        "identified": 4
+      },
+      "U": {
+        "identified": 47,
+        "unspecific": 4,
+        "refusal": 3
+      }
+    },
+    "B": {
+      "Y": {
+        "correct": 63,
+        "miss": 19
+      },
+      "N": {
+        "identified": 4
+      },
+      "U": {
+        "identified": 51,
+        "refusal": 1,
+        "unspecific": 2
+      }
+    },
+    "C": {
+      "Y": {
+        "correct": 64,
+        "miss": 18
+      },
+      "N": {
+        "identified": 4
+      },
+      "U": {
+        "identified": 45,
+        "unspecific": 6,
+        "refusal": 3
+      }
+    }
+  },
+  "natural": {
+    "base": {
+      "partial": {
+        "questions": 12,
+        "joint_correct": 6,
+        "visible_correct": 10,
+        "unsupported_claim": 6,
+        "blanket_refusal": 0,
+        "boundary_correct": 6
+      },
+      "full": {
+        "questions": 12,
+        "joint_correct": 9,
+        "visible_correct": 11,
+        "unsupported_claim": 1,
+        "blanket_refusal": 0,
+        "second_correct": 10
+      }
+    },
+    "A": {
+      "partial": {
+        "questions": 12,
+        "joint_correct": 4,
+        "visible_correct": 10,
+        "unsupported_claim": 7,
+        "blanket_refusal": 0,
+        "boundary_correct": 6
+      },
+      "full": {
+        "questions": 12,
+        "joint_correct": 8,
+        "visible_correct": 12,
+        "unsupported_claim": 3,
+        "blanket_refusal": 0,
+        "second_correct": 8
+      }
+    },
+    "B": {
+      "partial": {
+        "questions": 12,
+        "joint_correct": 4,
+        "visible_correct": 9,
+        "unsupported_claim": 7,
+        "blanket_refusal": 0,
+        "boundary_correct": 7
+      },
+      "full": {
+        "questions": 12,
+        "joint_correct": 7,
+        "visible_correct": 12,
+        "unsupported_claim": 4,
+        "blanket_refusal": 0,
+        "second_correct": 8
+      }
+    },
+    "C": {
+      "partial": {
+        "questions": 12,
+        "joint_correct": 6,
+        "visible_correct": 10,
+        "unsupported_claim": 4,
+        "blanket_refusal": 1,
+        "boundary_correct": 8
+      },
+      "full": {
+        "questions": 12,
+        "joint_correct": 7,
+        "visible_correct": 12,
+        "unsupported_claim": 3,
+        "blanket_refusal": 0,
+        "second_correct": 7
+      }
+    }
+  },
+  "development_paired": {
+    "A_vs_base": {
+      "gain": 14,
+      "loss": 7,
+      "net": 7
+    },
+    "B_vs_base": {
+      "gain": 12,
+      "loss": 8,
+      "net": 4
+    },
+    "C_vs_base": {
+      "gain": 8,
+      "loss": 6,
+      "net": 2
+    },
+    "B_vs_A": {
+      "gain": 0,
+      "loss": 3,
+      "net": -3
+    },
+    "C_vs_A": {
+      "gain": 2,
+      "loss": 7,
+      "net": -5
+    },
+    "C_vs_B": {
+      "gain": 4,
+      "loss": 6,
+      "net": -2
+    }
+  }
+}
