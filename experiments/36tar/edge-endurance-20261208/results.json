@@ -1,0 +1,44 @@
+{
+  "device": "Jetson Orin NX 8 GB",
+  "model": "Qwen3-VL-4B Q4_K_M",
+  "visual_projection": "F16",
+  "visual_pruning": "DTD",
+  "power_mode_w": 40,
+  "playback_rate": 1,
+  "samples_per_second": 1,
+  "question_period_s": 8,
+  "planned_wall_limit_s": 86400,
+  "active_s": 21841.310122726005,
+  "wall_s": 21850.994022803992,
+  "cooldown_s": 0.0,
+  "active_stages": 1,
+  "reached_planned_duration": false,
+  "arrived": 2729,
+  "admitted": 2729,
+  "returned": 2728,
+  "in_flight_at_stop": 1,
+  "missed_while_running": 0,
+  "board_first_visible_s": {
+    "n": 2728,
+    "p50": 3.9497181879996788,
+    "p95": 6.102301752995118,
+    "maximum": 6.175762288999977
+  },
+  "board_return_s": {
+    "n": 2728,
+    "p50": 6.225330182001926,
+    "p95": 8.549037134012906,
+    "maximum": 8.62986794799508
+  },
+  "generation_end_counts": {
+    "limit": 1336,
+    "eos": 1392
+  },
+  "peak_temperature_c": 78.656,
+  "min_available_system_memory_mib": 1059.3203125,
+  "shutdown_trigger": "OC3 counter increment",
+  "oc3_count_before": 1,
+  "oc3_count_at_trigger": 2,
+  "temperature_at_trigger_c": 77.25,
+  "fan_at_trigger_rpm": 3660
+}
