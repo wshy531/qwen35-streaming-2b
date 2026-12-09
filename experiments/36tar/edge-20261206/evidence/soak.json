@@ -1,0 +1,140 @@
+{
+  "completed_sessions": [
+    {
+      "profile": "MAXN_SUPER",
+      "received": 16,
+      "answered": 16,
+      "media_playback_seconds": null,
+      "watchdog_wall_seconds": 988.4106829930001,
+      "reached_end": false,
+      "exit_cause": "operator stopped after OC3 increment",
+      "first_text_s": {
+        "n": 16,
+        "min": 2.539677205999851,
+        "p50": 4.115615916500019,
+        "p95": 5.8637660559999745,
+        "max": 5.8637660559999745
+      },
+      "answer_s": {
+        "n": 16,
+        "min": 2.765049191000003,
+        "p50": 6.075254458499927,
+        "p95": 8.295005873999997,
+        "max": 8.295005873999997
+      },
+      "peak_temp_c": 66.937,
+      "minimum_available_mib": 948.8828125,
+      "power_w": {
+        "n": 1950,
+        "min": 7.28,
+        "p50": 8.22,
+        "p95": 24.592,
+        "max": 27.004
+      },
+      "dtd": {
+        "physical_lines": 120,
+        "fewer_tokens": 112,
+        "failed": 0,
+        "saved_tokens": 4173,
+        "requests_using_reduction": 8,
+        "finished_server_requests": 16
+      }
+    },
+    {
+      "profile": "40W",
+      "received": 68,
+      "answered": 68,
+      "media_playback_seconds": 4080.0048149510003,
+      "watchdog_wall_seconds": 4090.1845440919997,
+      "reached_end": true,
+      "exit_cause": "planned duration",
+      "first_text_s": {
+        "n": 68,
+        "min": 2.5502237430000605,
+        "p50": 4.0774651269998685,
+        "p95": 6.019783490000009,
+        "max": 6.04804117599997
+      },
+      "answer_s": {
+        "n": 68,
+        "min": 2.719344507999722,
+        "p50": 6.470141565499716,
+        "p95": 8.461290767999344,
+        "max": 8.486823762999848
+      },
+      "peak_temp_c": 64.468,
+      "minimum_available_mib": 926.12109375,
+      "power_w": {
+        "n": 8069,
+        "min": 5.389,
+        "p50": 6.024,
+        "p95": 23.14,
+        "max": 24.497
+      },
+      "dtd": {
+        "physical_lines": 510,
+        "fewer_tokens": 476,
+        "failed": 0,
+        "saved_tokens": 14611,
+        "requests_using_reduction": 34,
+        "finished_server_requests": 68
+      }
+    },
+    {
+      "profile": "40W-shortened",
+      "received": 22,
+      "answered": 22,
+      "media_playback_seconds": 1316.07142715,
+      "watchdog_wall_seconds": 1326.086506009,
+      "reached_end": false,
+      "exit_cause": "operator requested longer single run",
+      "first_text_s": {
+        "n": 22,
+        "min": 2.5562512030001017,
+        "p50": 4.082109585499893,
+        "p95": 5.934822438000083,
+        "max": 5.959113371999592
+      },
+      "answer_s": {
+        "n": 22,
+        "min": 2.802112345999376,
+        "p50": 6.058748116499828,
+        "p95": 8.371742940999866,
+        "max": 8.378287704000286
+      },
+      "peak_temp_c": 64.281,
+      "minimum_available_mib": 970.0,
+      "power_w": {
+        "n": 2615,
+        "min": 5.389,
+        "p50": 6.024,
+        "p95": 23.14,
+        "max": 24.36
+      },
+      "dtd": {
+        "physical_lines": 165,
+        "fewer_tokens": 154,
+        "failed": 0,
+        "saved_tokens": 5673,
+        "requests_using_reduction": 11,
+        "finished_server_requests": 22
+      }
+    }
+  ],
+  "longrun": {
+    "as_of": "2026-12-06T23:06:27+08:00",
+    "media_wall_seconds": 2994,
+    "seconds_since_sample": 2,
+    "target_seconds": 43200,
+    "sent": 50,
+    "answered": 50,
+    "peak_temp_c": 64.5,
+    "minimum_available_mib": 1075.97265625,
+    "oc_delta": {
+      "oc1_event_cnt": 0,
+      "oc2_event_cnt": 0,
+      "oc3_event_cnt": 0
+    },
+    "finished": false
+  }
+}
