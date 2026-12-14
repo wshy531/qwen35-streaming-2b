@@ -56,6 +56,25 @@ class TestGroups(unittest.TestCase):
         self.inputs[251]['frame_sha'] = self.inputs[250]['frame_sha']
         with self.assertRaises(ValueError): self.check()
 
+    def test_pair_cannot_just_reorder_or_repeat_frames(self):
+        left, right = self.inputs[250:252]
+        a, b = left['frame_sha']
+        for frames in ([b, a], [a, a, b], [b, a, b], [b, b, a, a]):
+            with self.subTest(frames=frames):
+                right['frame_sha'] = frames
+                right['pts_ms'] = list(range(100, 100 + len(frames)))
+                with self.assertRaisesRegex(ValueError, 'same distinct frames'):
+                    self.check()
+
+    def test_pair_can_share_context_but_lock_still_binds_frame_order(self):
+        left, right = self.inputs[750:752]
+        right['frame_sha'][0] = left['frame_sha'][0]
+        before = self.check()
+        right['frame_sha'].reverse()
+        after = self.check()
+        self.assertNotEqual(before['lock']['inputs'], after['lock']['inputs'])
+        self.assertEqual(before['lock']['sidecar_sha'], after['lock']['sidecar_sha'])
+
     def test_pair_must_be_same_question(self):
         self.inputs[251]['question'] += ' changed'
         with self.assertRaises(ValueError): self.check()

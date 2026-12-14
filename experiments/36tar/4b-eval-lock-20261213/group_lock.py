@@ -58,7 +58,9 @@ def audit(items, annotations, excluded, prior_frames=()):
         require(all(r["split"] == first["split"] for r in group), "unit crosses splits")
         if kind == "pair":
             require(first["question"] == group[1]["question"], "pair question mismatch")
-            require(first["frame_sha"] != group[1]["frame_sha"], "pair has identical pictures")
+            # Only this eligibility check ignores order and multiplicity. The lock keeps both.
+            require(set(first["frame_sha"]) != set(group[1]["frame_sha"]),
+                    "pair has the same distinct frames")
         elif kind == "chain":
             require(len({(r["family"], r["media_sha"]) for r in group}) == 1, "chain source mismatch")
             require(all(a["cutoff_ms"] < b["cutoff_ms"] for a, b in zip(group, group[1:])),
